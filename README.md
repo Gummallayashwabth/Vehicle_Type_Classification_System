@@ -36,7 +36,7 @@ Dataset: [Vehicle Type Recognition — Kaggle]
 
 ---
 
-## 🏗️ Project Structure
+##  Project Structure
 
 
 vehicle-type-classification/
@@ -65,7 +65,7 @@ vehicle-type-classification/
 │   └── best_model_final.keras
 
 
-## 🔬 Methodology
+##  Methodology
 
 ### Data Pipeline
 1. Load dataset from Kaggle; explore class distribution
@@ -94,7 +94,7 @@ vehicle-type-classification/
 
 ---
 
-## 🚀 How to Run
+##  How to Run
 
 ### Option A — Kaggle Notebook (Recommended)
 1. Go to [https://www.kaggle.com/datasets/kaggleashwin/vehicle-type-recognition](https://www.kaggle.com/datasets/kaggleashwin/vehicle-type-recognition)
@@ -103,7 +103,7 @@ vehicle-type-classification/
 4. Enable GPU: Settings → Accelerator → **GPU T4 x2**
 5. Click **"Run All"**
 
-## 📊 Expected Results
+##  Expected Results
 
 | Model | Expected Accuracy | Expected Macro F1 |
 |-------|-------------------|-------------------|
@@ -111,11 +111,11 @@ vehicle-type-classification/
 | MobileNetV2 | 88–94% | 0.87–0.93 |
 | EfficientNetB0 | 90–96% | 0.89–0.95 |
 
-*Actual results will vary based on dataset split and GPU/hardware.*
+
 
 ---
 
-## 📈 Output Figures
+##  Output Figures
 
 The notebook automatically saves the following figures to `/kaggle/working/outputs/`:
 
@@ -129,7 +129,7 @@ The notebook automatically saves the following figures to `/kaggle/working/outpu
 - **Error analysis** — misclassified images with true/predicted labels
 - **Comparison dashboard** — final accuracy, F1, and inference time summary
 
-## 🔍 Grad-CAM Explainability
+##  Grad-CAM Explainability
 
 Grad-CAM (Gradient-weighted Class Activation Mapping) highlights which image regions most influenced the model's prediction. This is used to:
 - Verify that correct predictions focus on vehicle body features
